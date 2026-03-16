@@ -1,0 +1,60 @@
+﻿@model IEnumerable<Consuming_CRUD_API.Models.Student>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+@if(TempData["success"] != null)
+{
+    <div class="alert alert-success">@TempData["success"]</div>
+}
+@if (TempData["update"] != null)
+{
+    <div class="alert alert-success">@TempData["update"]</div>
+}
+@if (TempData["delete"] != null)
+{
+    <div class="alert alert-success">@TempData["delete"]</div>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.stdName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.stdEmail)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.stdName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.stdEmail)
+            </td>
+            <td>
+                @Html.ActionLink("Edit", "Edit", new { item.id }) |
+                @Html.ActionLink("Details", "Details", new { item.id }) |
+                @Html.ActionLink("Delete", "Delete", new { item.id })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

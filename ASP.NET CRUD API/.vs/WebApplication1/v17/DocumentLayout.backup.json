@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-II (ACCP PRIME 2.0)\\Azure Lectures\\Azure(2406C2)\\ASP.NET CRUD API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49B39CFC-1DC2-4E6F-A362-3130FE77EA15}|WebApplication1\\WebApplication1.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-ii (accp prime 2.0)\\azure lectures\\azure(2406c2)\\asp.net crud api\\webapplication1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49B39CFC-1DC2-4E6F-A362-3130FE77EA15}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49B39CFC-1DC2-4E6F-A362-3130FE77EA15}|WebApplication1\\WebApplication1.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-ii (accp prime 2.0)\\azure lectures\\azure(2406c2)\\asp.net crud api\\webapplication1\\models\\crudapi2406c2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49B39CFC-1DC2-4E6F-A362-3130FE77EA15}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\crudapi2406c2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49B39CFC-1DC2-4E6F-A362-3130FE77EA15}|WebApplication1\\WebApplication1.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-ii (accp prime 2.0)\\azure lectures\\azure(2406c2)\\asp.net crud api\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49B39CFC-1DC2-4E6F-A362-3130FE77EA15}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49B39CFC-1DC2-4E6F-A362-3130FE77EA15}|WebApplication1\\WebApplication1.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-ii (accp prime 2.0)\\azure lectures\\azure(2406c2)\\asp.net crud api\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{49B39CFC-1DC2-4E6F-A362-3130FE77EA15}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 296,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-II (ACCP PRIME 2.0)\\Azure Lectures\\Azure(2406C2)\\ASP.NET CRUD API\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-II (ACCP PRIME 2.0)\\Azure Lectures\\Azure(2406C2)\\ASP.NET CRUD API\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:38:24.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-II (ACCP PRIME 2.0)\\Azure Lectures\\Azure(2406C2)\\ASP.NET CRUD API\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.json",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-II (ACCP PRIME 2.0)\\Azure Lectures\\Azure(2406C2)\\ASP.NET CRUD API\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T06:37:28.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrudApi2406c2Context.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-II (ACCP PRIME 2.0)\\Azure Lectures\\Azure(2406C2)\\ASP.NET CRUD API\\WebApplication1\\Models\\CrudApi2406c2Context.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\CrudApi2406c2Context.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-II (ACCP PRIME 2.0)\\Azure Lectures\\Azure(2406C2)\\ASP.NET CRUD API\\WebApplication1\\Models\\CrudApi2406c2Context.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\CrudApi2406c2Context.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:37:20.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-II (ACCP PRIME 2.0)\\Azure Lectures\\Azure(2406C2)\\ASP.NET CRUD API\\WebApplication1\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-II (ACCP PRIME 2.0)\\Azure Lectures\\Azure(2406C2)\\ASP.NET CRUD API\\WebApplication1\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:30:34.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

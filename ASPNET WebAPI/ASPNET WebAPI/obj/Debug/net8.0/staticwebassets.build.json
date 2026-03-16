@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "3iDr0jHokqTghsrC4mLTPeHWxVGwK1krpHiJwJ6xj7w=",
+  "Source": "ASPNET WebAPI",
+  "BasePath": "_content/ASPNET WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

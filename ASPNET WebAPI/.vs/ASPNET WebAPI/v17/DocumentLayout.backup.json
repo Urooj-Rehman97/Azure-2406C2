@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\ACCP AI\\HDSE-I(ACCP AI 7144)\\C# (2410B2)\\ASPNET WebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E75FA90-7C5C-4CE1-A146-B580B5E02022}|ASPNET WebAPI\\ASPNET WebAPI.csproj|z:\\accp ai\\hdse-i(accp ai 7144)\\c# (2410b2)\\aspnet webapi\\aspnet webapi\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E75FA90-7C5C-4CE1-A146-B580B5E02022}|ASPNET WebAPI\\ASPNET WebAPI.csproj|solutionrelative:aspnet webapi\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "Z:\\ACCP AI\\HDSE-I(ACCP AI 7144)\\C# (2410B2)\\ASPNET WebAPI\\ASPNET WebAPI\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "ASPNET WebAPI\\Controllers\\ValuesController.cs",
+              "ToolTip": "Z:\\ACCP AI\\HDSE-I(ACCP AI 7144)\\C# (2410B2)\\ASPNET WebAPI\\ASPNET WebAPI\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "ASPNET WebAPI\\Controllers\\ValuesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAewBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:37:35.894Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

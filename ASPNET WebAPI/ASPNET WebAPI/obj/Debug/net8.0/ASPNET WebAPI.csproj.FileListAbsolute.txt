@@ -1,0 +1,36 @@
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\appsettings.Development.json
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\appsettings.json
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\ASPNET WebAPI.staticwebassets.endpoints.json
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\ASPNET WebAPI.exe
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\ASPNET WebAPI.deps.json
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\ASPNET WebAPI.runtimeconfig.json
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\ASPNET WebAPI.dll
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\ASPNET WebAPI.pdb
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.csproj.AssemblyReference.cache
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.GeneratedMSBuildEditorConfig.editorconfig
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.AssemblyInfoInputs.cache
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.AssemblyInfo.cs
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.csproj.CoreCompileInputs.cache
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.MvcApplicationPartsAssemblyInfo.cs
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.MvcApplicationPartsAssemblyInfo.cache
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\scopedcss\bundle\ASPNET WebAPI.styles.css
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets.build.json
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets.development.json
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets\msbuild.ASPNET WebAPI.Microsoft.AspNetCore.StaticWebAssets.props
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets\msbuild.ASPNET WebAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.ASPNET WebAPI.props
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ASPNET WebAPI.props
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ASPNET WebAPI.props
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets.pack.json
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET W.41B6BF0A.Up2Date
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.dll
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\refint\ASPNET WebAPI.dll
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.pdb
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ASPNET WebAPI.genruntimeconfig.cache
+Z:\ACCP AI\HDSE-I(ACCP AI 7144)\C# (2410B2)\ASPNET WebAPI\ASPNET WebAPI\obj\Debug\net8.0\ref\ASPNET WebAPI.dll
